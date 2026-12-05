@@ -1,5 +1,5 @@
 # AGENTS.md
 
-## テストの記述
+## Writing tests
 
-- テストケース名、テストスイート名、アサーションに添える説明文は日本語で記述する。
+- Write test case names, test suite names, and assertion messages in Japanese.

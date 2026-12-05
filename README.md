@@ -89,5 +89,3 @@ To include the browser tests, set `FT_TALLY_CHROME` to the path of the Chrome ex
 ```sh
 FT_TALLY_CHROME="/path/to/chrome" node --test
 ```
-
-For the feature requirements and implementation constraints, see the [assignment specification (Japanese)](docs/ft_tally.md).

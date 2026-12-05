@@ -1,8 +1,8 @@
 # AGENTS.md
 
-## Web の規約
+## Web requirements
 
-- DOM API と `File` の使用は Web 層に限る。`app.js` は `<script type="module">` で読み込み、`src/core/` のモジュールをそのままインポートする。
-- CSV の値を DOM に挿入するときは `textContent` を使い、`innerHTML` は使わない。
-- 表の見出しのクリックは、表に1つだけリスナーを登録して処理する（イベント委譲）。
-- パースエラーなどはページ上に表示し、コンソールに未捕捉例外を出さない。
+- Use DOM APIs and `File` only in the web layer. Load `app.js` with `<script type="module">` and import the modules from `src/core/` directly without modifying them.
+- Insert CSV values into the DOM with `textContent`. Do not use `innerHTML`.
+- Handle table header clicks through event delegation, using exactly one listener on the table.
+- Display parsing errors and other errors on the page. Prevent uncaught exceptions from reaching the console.

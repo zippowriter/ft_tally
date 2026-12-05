@@ -89,5 +89,3 @@ node --test
 ```sh
 FT_TALLY_CHROME="/path/to/chrome" node --test
 ```
-
-機能仕様と実装上の制約は [課題文](docs/ft_tally.md) を参照してください。

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-## CLI の規約
+## CLI requirements
 
-- `node:fs` と `node:process` の使用は CLI 層に限る。CSV の読み取りと集計には共通の `src/core/` のロジックを使う。
-- 存在しないファイル、未知の列名、不正なオプションはエラーとして扱う。エラー時はメッセージを標準エラー出力に表示し、終了コード `1` で終了する。
+- Use `node:fs` and `node:process` only in the CLI layer. Use the shared logic in `src/core/` for CSV parsing and aggregation.
+- Treat missing files, unknown column names, and invalid options as errors. On error, write a message to standard error and exit with status `1`.
